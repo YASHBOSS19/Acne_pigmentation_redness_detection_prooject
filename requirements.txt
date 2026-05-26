@@ -1,0 +1,13 @@
+torch
+torchvision
+streamlit
+fastapi
+uvicorn
+python-multipart
+opencv-python
+numpy
+pillow
+scikit-learn
+mediapipe
+transformers
+tqdm

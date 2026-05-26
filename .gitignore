@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+dataset/
+notebooks/
+docs/
+models/
+.idea/
+data/
+
+
+
